@@ -1,0 +1,10 @@
+name,category,amount
+Alice,Food,12.50
+Bob,Transport,8.75
+Cara,Food,
+Dan,Utilities,45.00
+Eve,Food,not_a_number
+Frank,Transport,20.00,unexpected
+Grace,Health,30.25
+Henry,Food,fifteen
+Ivy,Utilities,60.00
