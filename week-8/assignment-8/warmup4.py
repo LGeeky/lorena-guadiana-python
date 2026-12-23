@@ -1,0 +1,9 @@
+# pip freeze output:
+# certifi==2026.11.20
+# charset-normalizer==3.5.3
+# idna==3.22
+# requests==2.34.2
+# urllib3==2.8.1
+import requests
+
+print("requests version:", requests.__version__)

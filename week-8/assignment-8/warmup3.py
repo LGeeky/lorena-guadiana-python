@@ -1,9 +1,6 @@
-# pip freeze output:
-# certifi==2026.11.20
-# charset-normalizer==3.5.3
-# idna==3.22
-# requests==2.34.2
-# urllib3==2.8.1
-import requests
-
-print("requests version:", requests.__version__)
+try:
+    with open("../data/missing.txt") as file:
+        contents = file.read()
+        print(contents)
+except FileNotFoundError:
+    print('Error: "missing.txt" was not found. Please check the file path and try again.')
