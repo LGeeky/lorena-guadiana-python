@@ -6,12 +6,13 @@ def safe_divide(numerator, denominator):
 
 
 if __name__ == "__main__":
-    numerator = float(input("Enter the numerator: "))
-    denominator = float(input("Enter the denominator: "))
+    while True:
+        user_input = input("Enter a number: ")
 
-    result = safe_divide(numerator, denominator)
-
-    if result is None:
-        print("Can't divide by zero - please try a non-zero denominator.")
-    else:
-        print(f"{numerator} ÷ {denominator} = {result}")
+        try:
+            number = float(user_input)
+        except ValueError:
+            print("That's not a valid number. Try again.")
+        else:
+            print(f"You entered: {number}")
+            break
