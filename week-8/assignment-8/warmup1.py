@@ -1,9 +1,17 @@
-numerator = float(input("Enter the numerator: "))
-denominator = float(input("Enter the denominator: "))
+def safe_divide(numerator, denominator):
+    try:
+        return numerator / denominator
+    except ZeroDivisionError:
+        return None
 
-try:
-    result = numerator / denominator
-except ZeroDivisionError:
-    print("Can't divide by zero - please try a non-zero denominator.")
-else:
-    print(f"{numerator} ÷ {denominator} = {result}")
+
+if __name__ == "__main__":
+    numerator = float(input("Enter the numerator: "))
+    denominator = float(input("Enter the denominator: "))
+
+    result = safe_divide(numerator, denominator)
+
+    if result is None:
+        print("Can't divide by zero - please try a non-zero denominator.")
+    else:
+        print(f"{numerator} ÷ {denominator} = {result}")
