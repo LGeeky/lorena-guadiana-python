@@ -1,11 +1,9 @@
-# pytest --version output:
-# pytest 8.3.4
-#
 # pip freeze output:
-# iniconfig==2.0.0
-# packaging==24.2
-# pluggy==1.5.0
-# pytest==8.3.4
-import pytest
+# certifi==2026.11.20
+# charset-normalizer==3.5.3
+# idna==3.22
+# requests==2.34.2
+# urllib3==2.8.1
+import requests
 
-print("pytest version:", pytest.__version__)
+print("requests version:", requests.__version__)
